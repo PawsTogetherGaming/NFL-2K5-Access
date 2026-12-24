@@ -35,7 +35,11 @@ The installer includes the runtime, local build tools, accessibility reader, Pri
 
 ## Updating
 
-Close the game. Run **NFL.2K5.Access.Update.exe** and select the folder containing **Play NFL 2K5.exe**. Press Alt+I and confirm. Compatible updates keep saves and settings. If you previously used Preview 6, download the public updater manually once. After that, use **Check for updates.exe** in your installation folder. The game never checks automatically.
+**Already on 0.1.0.8 or later?** Open **Play NFL 2K5.exe** as usual. It checks GitHub for up to three seconds before play. If a newer public release is available, read the notes with the arrow keys. Press Alt+U to download and verify the update, then confirm installation. Press Escape or Alt+P to play without updating. Hold Shift when opening the launcher to skip the check. If you're offline, play continues.
+
+**On 0.1.0.7 or Preview 6?** Close the game and use the [small updater](https://github.com/PawsTogetherGaming/NFL-2K5-Access/releases/latest/download/NFL.2K5.Access.Update.exe) once. The old checker can fail to connect on some PCs. Choose the folder containing **Play NFL 2K5.exe**, press Alt+I and confirm. Compatible updates keep your game files, VIPs, saves and settings.
+
+Open **Check for updates.exe** for a manual check. Press Alt+R in setup to read the changes, or open **Release notes.txt** in the game folder after installation. You can also read the [latest release notes](https://github.com/PawsTogetherGaming/NFL-2K5-Access/releases/latest).
 
 ## Reporting a problem
 
