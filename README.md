@@ -25,6 +25,18 @@ The installer includes the runtime, local build tools, accessibility reader, Pri
 4. When asked, choose Yes to open the accessibility guide. Both guides are also available under **Guides** in HTML and plain text.
 5. Start your screen reader, connect the controller, and open **Play NFL 2K5.exe**. This launcher starts speech with the game.
 
+## Load the included NFL 2026 roster
+
+Version 0.1.0.10 includes the [NFL 2K5 modding community’s Week 1 roster](https://github.com/lostsoul63b/NFL-Ratings) for the 2026 season, released September 23, 2026. Both the full installer and the small updater include it. You can still play with the original 2004 roster.
+
+1. Save any pending edits. From the main menu, choose **Options**, **Load / Save**, then **Load**.
+2. If asked to continue, press D-pad Down for **Yes** and press A.
+3. Use D-pad Up or Down to find **NFL 2026, 41 blocks, Roster**. Press A to load it and A to confirm.
+4. Back out with B. Choose **Quick Game** or start a new franchise.
+
+Existing franchises keep their rosters. To switch back to a saved roster, repeat the steps and choose its name. Setup skips the included roster if the name or save slot is already in use, preserving your edits.
+
+
 ## First controls
 
 - F1 repeats speech. F5 reads the screen. F12 gives help for your current screen.
